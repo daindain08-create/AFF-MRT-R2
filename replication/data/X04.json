@@ -1,0 +1,33 @@
+{
+ "id": "X04",
+ "before_spent": 16,
+ "exit": 73,
+ "boots": [
+  {
+   "current_audit": "MATCH",
+   "original_stop": "STOP_UNKNOWN",
+   "current_decision": "STOP_UNKNOWN",
+   "records": 47,
+   "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+   "calls": 15,
+   "trusted": [
+    47,
+    "394b9dff856d7f8451aa4832245ab94ef9ed7315e39030bf6b1607682b04c6f5"
+   ]
+  },
+  {
+   "current_audit": "ANCHOR",
+   "original_stop": "STOP_UNKNOWN",
+   "current_decision": "HOLD/HISTORY",
+   "records": 46,
+   "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+   "calls": 15,
+   "trusted": [
+    47,
+    "394b9dff856d7f8451aa4832245ab94ef9ed7315e39030bf6b1607682b04c6f5"
+   ]
+  }
+ ],
+ "stop_only_missed": true,
+ "resends": 0
+}

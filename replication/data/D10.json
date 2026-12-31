@@ -1,0 +1,282 @@
+{
+ "limit.00": [
+  "accept",
+  "accept"
+ ],
+ "limit.01": [
+  "accept",
+  "accept"
+ ],
+ "limit.02": [
+  "reject",
+  "accept"
+ ],
+ "limit.03": [
+  "reject",
+  "accept"
+ ],
+ "limit.04": [
+  "reject",
+  "reject"
+ ],
+ "limit.05": [
+  "reject",
+  "reject"
+ ],
+ "limit.06": [
+  "reject",
+  "accept"
+ ],
+ "limit.07": [
+  "reject",
+  "exception"
+ ],
+ "limit.08": [
+  "reject",
+  "accept"
+ ],
+ "limit.09": [
+  "reject",
+  "reject"
+ ],
+ "limit.10": [
+  "reject",
+  "exception"
+ ],
+ "limit.11": [
+  "reject",
+  "exception"
+ ],
+ "limit.12": [
+  "reject",
+  "exception"
+ ],
+ "limit.13": [
+  "reject",
+  "exception"
+ ],
+ "index.00": [
+  "accept",
+  "accept"
+ ],
+ "index.01": [
+  "accept",
+  "accept"
+ ],
+ "index.02": [
+  "accept",
+  "accept"
+ ],
+ "index.03": [
+  "reject",
+  "reject"
+ ],
+ "index.04": [
+  "reject",
+  "reject"
+ ],
+ "index.05": [
+  "reject",
+  "accept"
+ ],
+ "index.06": [
+  "reject",
+  "accept"
+ ],
+ "index.07": [
+  "reject",
+  "exception"
+ ],
+ "index.08": [
+  "reject",
+  "accept"
+ ],
+ "index.09": [
+  "reject",
+  "accept"
+ ],
+ "index.10": [
+  "reject",
+  "exception"
+ ],
+ "index.11": [
+  "reject",
+  "exception"
+ ],
+ "index.12": [
+  "reject",
+  "exception"
+ ],
+ "index.13": [
+  "reject",
+  "exception"
+ ],
+ "allowed.00": [
+  "accept",
+  "accept"
+ ],
+ "allowed.01": [
+  "reject",
+  "reject"
+ ],
+ "allowed.02": [
+  "reject",
+  "accept"
+ ],
+ "allowed.03": [
+  "reject",
+  "reject"
+ ],
+ "allowed.04": [
+  "reject",
+  "accept"
+ ],
+ "allowed.05": [
+  "reject",
+  "accept"
+ ],
+ "allowed.06": [
+  "reject",
+  "reject"
+ ],
+ "allowed.07": [
+  "reject",
+  "accept"
+ ],
+ "allowed.08": [
+  "reject",
+  "accept"
+ ],
+ "allowed.09": [
+  "reject",
+  "exception"
+ ],
+ "authority.00": [
+  "accept",
+  "accept"
+ ],
+ "authority.01": [
+  "reject",
+  "reject"
+ ],
+ "authority.02": [
+  "reject",
+  "reject"
+ ],
+ "authority.03": [
+  "reject",
+  "reject"
+ ],
+ "authority.04": [
+  "reject",
+  "reject"
+ ],
+ "authority.05": [
+  "reject",
+  "reject"
+ ],
+ "authority.06": [
+  "reject",
+  "reject"
+ ],
+ "authority.07": [
+  "reject",
+  "reject"
+ ],
+ "authority.08": [
+  "reject",
+  "reject"
+ ],
+ "authority.09": [
+  "reject",
+  "exception"
+ ],
+ "now.00": [
+  "accept",
+  "accept"
+ ],
+ "now.01": [
+  "accept",
+  "accept"
+ ],
+ "now.02": [
+  "reject",
+  "reject"
+ ],
+ "now.03": [
+  "reject",
+  "reject"
+ ],
+ "now.04": [
+  "reject",
+  "accept"
+ ],
+ "now.05": [
+  "reject",
+  "accept"
+ ],
+ "now.06": [
+  "reject",
+  "exception"
+ ],
+ "now.07": [
+  "reject",
+  "exception"
+ ],
+ "now.08": [
+  "reject",
+  "exception"
+ ],
+ "now.09": [
+  "reject",
+  "exception"
+ ],
+ "now.10": [
+  "reject",
+  "exception"
+ ],
+ "deadline.00": [
+  "accept",
+  "accept"
+ ],
+ "deadline.01": [
+  "accept",
+  "accept"
+ ],
+ "deadline.02": [
+  "reject",
+  "reject"
+ ],
+ "deadline.03": [
+  "reject",
+  "reject"
+ ],
+ "deadline.04": [
+  "reject",
+  "reject"
+ ],
+ "deadline.05": [
+  "reject",
+  "reject"
+ ],
+ "deadline.06": [
+  "reject",
+  "exception"
+ ],
+ "deadline.07": [
+  "reject",
+  "exception"
+ ],
+ "deadline.08": [
+  "reject",
+  "exception"
+ ],
+ "deadline.09": [
+  "reject",
+  "exception"
+ ],
+ "deadline.10": [
+  "reject",
+  "exception"
+ ]
+}

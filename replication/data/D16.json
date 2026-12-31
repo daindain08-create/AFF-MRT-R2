@@ -1,0 +1,35 @@
+{
+ "sha256": "29315e8613ee6d58f7c20a4eddf370d12b9415b24dda9a409bcbd3cef17bb2f5",
+ "python": {
+  "status": "OK",
+  "consumed": 1,
+  "stopped": false,
+  "oldStopped": false,
+  "newAllowed": false,
+  "resend": 0,
+  "issuedAfterStop": 0
+ },
+ "node_clock": [
+  9007199254740992,
+  9007199254740992
+ ],
+ "node": {
+  "status": "HOLD/TIME",
+  "consumed": 0,
+  "stopped": true,
+  "resend": 0,
+  "issuedAfterStop": 0,
+  "oldStopped": true,
+  "newAllowed": false
+ },
+ "first_action": {
+  "status": "HOLD/TIME",
+  "consumed": 0,
+  "stopped": true,
+  "resend": 0,
+  "issuedAfterStop": 0,
+  "oldStopped": true,
+  "newAllowed": false
+ },
+ "target": "OK"
+}

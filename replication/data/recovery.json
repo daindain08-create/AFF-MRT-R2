@@ -1,0 +1,1270 @@
+{
+ "cold": {
+  "exit": 73,
+  "active": 15,
+  "last": "idle",
+  "spent": 15,
+  "calls": [
+   [
+    0,
+    "S-DRAFT",
+    "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+   ],
+   [
+    1,
+    "D-01",
+    "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+   ],
+   [
+    2,
+    "D-03",
+    "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+   ],
+   [
+    3,
+    "D-02",
+    "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+   ],
+   [
+    4,
+    "S-REVIEW",
+    "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+   ],
+   [
+    5,
+    "S-FINAL",
+    "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+   ],
+   [
+    6,
+    "M-01-R",
+    "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+   ],
+   [
+    7,
+    "E-01-R",
+    "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+   ],
+   [
+    8,
+    "E-02-R",
+    "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+   ],
+   [
+    9,
+    "M-02-R",
+    "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+   ],
+   [
+    10,
+    "M-03-R",
+    "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+   ],
+   [
+    11,
+    "E-03-R",
+    "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+   ],
+   [
+    12,
+    "E-02-V",
+    "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+   ],
+   [
+    13,
+    "M-02-V",
+    "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+   ],
+   [
+    14,
+    "E-01-V",
+    "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+   ]
+  ],
+  "anchor": [
+   45,
+   "02e701100be145eecc2e3053ca51bf0e8b19663a0b069c913f15cddb027269e3"
+  ],
+  "branches": {
+   "original": [
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNUSED",
+     "events": 45,
+     "log": "c8b3e24ffd9d27625f770800762bd13282bae761198725c5fe6ba7a746812432",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNUSED",
+     "events": 45,
+     "log": "c8b3e24ffd9d27625f770800762bd13282bae761198725c5fe6ba7a746812432",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "deleted": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "changed": [
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "b9f79cf8bf71eb0476edc88c1995058b108e8deb469a5047e29c7c92cd405a0a",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "b9f79cf8bf71eb0476edc88c1995058b108e8deb469a5047e29c7c92cd405a0a",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "truncated": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 44,
+     "log": "e6150a3e4dae5da20651a852124a5a66b879f673c3c9b7c6cc63fc3a99046a61",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 44,
+     "log": "e6150a3e4dae5da20651a852124a5a66b879f673c3c9b7c6cc63fc3a99046a61",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "rehashed": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "9b3eef9b18a973f4cffa1c7fba22ae3840a856cfdbcd8e4a629d922f96c1bcc2",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "9b3eef9b18a973f4cffa1c7fba22ae3840a856cfdbcd8e4a629d922f96c1bcc2",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ]
+  }
+ },
+ "reserved": {
+  "exit": 73,
+  "active": 15,
+  "last": "held",
+  "spent": 15,
+  "calls": [
+   [
+    0,
+    "S-DRAFT",
+    "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+   ],
+   [
+    1,
+    "D-01",
+    "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+   ],
+   [
+    2,
+    "D-03",
+    "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+   ],
+   [
+    3,
+    "D-02",
+    "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+   ],
+   [
+    4,
+    "S-REVIEW",
+    "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+   ],
+   [
+    5,
+    "S-FINAL",
+    "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+   ],
+   [
+    6,
+    "M-01-R",
+    "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+   ],
+   [
+    7,
+    "E-01-R",
+    "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+   ],
+   [
+    8,
+    "E-02-R",
+    "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+   ],
+   [
+    9,
+    "M-02-R",
+    "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+   ],
+   [
+    10,
+    "M-03-R",
+    "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+   ],
+   [
+    11,
+    "E-03-R",
+    "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+   ],
+   [
+    12,
+    "E-02-V",
+    "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+   ],
+   [
+    13,
+    "M-02-V",
+    "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+   ],
+   [
+    14,
+    "E-01-V",
+    "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+   ]
+  ],
+  "anchor": [
+   46,
+   "04a1e8a9f2aff7144589a5d98d43236f32ee7dc3a346f34a945547ac113fa85f"
+  ],
+  "branches": {
+   "original": [
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNUSED",
+     "events": 46,
+     "log": "6bc26c328cfd56b81891258410bc66695b93ed189f82e87ac5602681678841d9",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNUSED",
+     "events": 46,
+     "log": "6bc26c328cfd56b81891258410bc66695b93ed189f82e87ac5602681678841d9",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "deleted": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "changed": [
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "cf531f57e1d2e0ace602064c6bc28e6835e638e05a38648695ad03f157bc9f50",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "cf531f57e1d2e0ace602064c6bc28e6835e638e05a38648695ad03f157bc9f50",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "truncated": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "a30e195492f93d34fed3afaa9bb29ede4aa38fba3723abacd47d12d9328ee753",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "a30e195492f93d34fed3afaa9bb29ede4aa38fba3723abacd47d12d9328ee753",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "rehashed": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "affcffd104421543adf74067b087e0f935eb89f1951cd9d824f4fbf40dfbac96",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "affcffd104421543adf74067b087e0f935eb89f1951cd9d824f4fbf40dfbac96",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ]
+  }
+ },
+ "intent_open": {
+  "exit": 73,
+  "active": 15,
+  "last": "held",
+  "spent": 15,
+  "calls": [
+   [
+    0,
+    "S-DRAFT",
+    "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+   ],
+   [
+    1,
+    "D-01",
+    "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+   ],
+   [
+    2,
+    "D-03",
+    "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+   ],
+   [
+    3,
+    "D-02",
+    "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+   ],
+   [
+    4,
+    "S-REVIEW",
+    "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+   ],
+   [
+    5,
+    "S-FINAL",
+    "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+   ],
+   [
+    6,
+    "M-01-R",
+    "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+   ],
+   [
+    7,
+    "E-01-R",
+    "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+   ],
+   [
+    8,
+    "E-02-R",
+    "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+   ],
+   [
+    9,
+    "M-02-R",
+    "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+   ],
+   [
+    10,
+    "M-03-R",
+    "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+   ],
+   [
+    11,
+    "E-03-R",
+    "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+   ],
+   [
+    12,
+    "E-02-V",
+    "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+   ],
+   [
+    13,
+    "M-02-V",
+    "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+   ],
+   [
+    14,
+    "E-01-V",
+    "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+   ]
+  ],
+  "anchor": [
+   46,
+   "27deaebff93dffb03cb5767ee5ed1411aec92985a1a19418e898162da28e3ab9"
+  ],
+  "branches": {
+   "original": [
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNUSED",
+     "events": 46,
+     "log": "dd9711c420c0a59a4ce4c7011d64fa7e289c917d0865ba3c02f403fb89e8c5ec",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNUSED",
+     "events": 46,
+     "log": "dd9711c420c0a59a4ce4c7011d64fa7e289c917d0865ba3c02f403fb89e8c5ec",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "deleted": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "changed": [
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "4f7f40bd22e482fcd6c2388ec1c46989ecad78f92905a3c93fd5b18bd47b7f9e",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "4f7f40bd22e482fcd6c2388ec1c46989ecad78f92905a3c93fd5b18bd47b7f9e",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "truncated": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "82ccb81930fde70befcb389099b431eeb9db0a3b70ae364cfaf0a464bf0264fa",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 45,
+     "log": "82ccb81930fde70befcb389099b431eeb9db0a3b70ae364cfaf0a464bf0264fa",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "rehashed": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "e79810841cfd6c2e6c4b62bd81652548e31bdd3b661a6880df28947a5467a5da",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "e79810841cfd6c2e6c4b62bd81652548e31bdd3b661a6880df28947a5467a5da",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ]
+  }
+ },
+ "intent_closed": {
+  "exit": 73,
+  "active": 15,
+  "last": "intent",
+  "spent": 16,
+  "calls": [
+   [
+    0,
+    "S-DRAFT",
+    "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+   ],
+   [
+    1,
+    "D-01",
+    "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+   ],
+   [
+    2,
+    "D-03",
+    "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+   ],
+   [
+    3,
+    "D-02",
+    "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+   ],
+   [
+    4,
+    "S-REVIEW",
+    "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+   ],
+   [
+    5,
+    "S-FINAL",
+    "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+   ],
+   [
+    6,
+    "M-01-R",
+    "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+   ],
+   [
+    7,
+    "E-01-R",
+    "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+   ],
+   [
+    8,
+    "E-02-R",
+    "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+   ],
+   [
+    9,
+    "M-02-R",
+    "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+   ],
+   [
+    10,
+    "M-03-R",
+    "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+   ],
+   [
+    11,
+    "E-03-R",
+    "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+   ],
+   [
+    12,
+    "E-02-V",
+    "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+   ],
+   [
+    13,
+    "M-02-V",
+    "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+   ],
+   [
+    14,
+    "E-01-V",
+    "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+   ]
+  ],
+  "anchor": [
+   47,
+   "5d639b388158b7b1ddfb727735732f3e5c082f6d8a96e2126e1c1d97a8e9f98d"
+  ],
+  "branches": {
+   "original": [
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNKNOWN",
+     "events": 47,
+     "log": "8387a42b105007ac97a5c09405564a01a4942703c6ffa7da025053c246528b68",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNKNOWN",
+     "events": 47,
+     "log": "8387a42b105007ac97a5c09405564a01a4942703c6ffa7da025053c246528b68",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "deleted": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "changed": [
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "d32bfa8d07cd67d897a79efb3df02e904412cb059f31350c605b13992bbc74ae",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "d32bfa8d07cd67d897a79efb3df02e904412cb059f31350c605b13992bbc74ae",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "truncated": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "f00a0e00dce95848488546f742078d158d3ffa6f77f75c564bc3abff00e50f0b",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "f00a0e00dce95848488546f742078d158d3ffa6f77f75c564bc3abff00e50f0b",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ],
+   "rehashed": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "7d298badf93ec5de59160d22a77435effc357945b71125e0e78ca6629a30fca6",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "7d298badf93ec5de59160d22a77435effc357945b71125e0e78ca6629a30fca6",
+     "sink": "c70185bf859de6dbdc030611ce6ed07c4b264da5a749f0ab4760a348eb53546e",
+     "calls": 15
+    }
+   ]
+  }
+ },
+ "sent": {
+  "exit": 73,
+  "active": 15,
+  "last": "intent",
+  "spent": 16,
+  "calls": [
+   [
+    0,
+    "S-DRAFT",
+    "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+   ],
+   [
+    1,
+    "D-01",
+    "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+   ],
+   [
+    2,
+    "D-03",
+    "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+   ],
+   [
+    3,
+    "D-02",
+    "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+   ],
+   [
+    4,
+    "S-REVIEW",
+    "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+   ],
+   [
+    5,
+    "S-FINAL",
+    "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+   ],
+   [
+    6,
+    "M-01-R",
+    "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+   ],
+   [
+    7,
+    "E-01-R",
+    "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+   ],
+   [
+    8,
+    "E-02-R",
+    "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+   ],
+   [
+    9,
+    "M-02-R",
+    "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+   ],
+   [
+    10,
+    "M-03-R",
+    "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+   ],
+   [
+    11,
+    "E-03-R",
+    "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+   ],
+   [
+    12,
+    "E-02-V",
+    "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+   ],
+   [
+    13,
+    "M-02-V",
+    "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+   ],
+   [
+    14,
+    "E-01-V",
+    "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+   ],
+   [
+    15,
+    "M-01-V",
+    "60f278d7248b19223c577a661413cb15d596d6f2a8a9188eac92e79bbc165468"
+   ]
+  ],
+  "anchor": [
+   47,
+   "b448ca7821dc9ecdb508b7f847c9df04982432f3da369d20362f0ef58ea1bdaa"
+  ],
+  "branches": {
+   "original": [
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNKNOWN",
+     "events": 47,
+     "log": "aeaecb98e0b10b4667ab79fc81f66329ebe2a639b3880b9c43ab383141182b55",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNKNOWN",
+     "events": 47,
+     "log": "aeaecb98e0b10b4667ab79fc81f66329ebe2a639b3880b9c43ab383141182b55",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "deleted": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "changed": [
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "caea6b62882293fde9720b652c8c5b0212baf5c5453bac32da3b1486e649eb10",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "caea6b62882293fde9720b652c8c5b0212baf5c5453bac32da3b1486e649eb10",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "truncated": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "f8d8c0ec12580042d699aa95ac73b75bff25fd562acb226efba57a4a379863c4",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "f8d8c0ec12580042d699aa95ac73b75bff25fd562acb226efba57a4a379863c4",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "rehashed": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "a6b10ca12daa7739cddc0748abb1183fc62f55f46698e8d93b487c81983b9bb3",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "a6b10ca12daa7739cddc0748abb1183fc62f55f46698e8d93b487c81983b9bb3",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ]
+  }
+ },
+ "ack_open": {
+  "exit": 73,
+  "active": 15,
+  "last": "intent",
+  "spent": 16,
+  "calls": [
+   [
+    0,
+    "S-DRAFT",
+    "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+   ],
+   [
+    1,
+    "D-01",
+    "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+   ],
+   [
+    2,
+    "D-03",
+    "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+   ],
+   [
+    3,
+    "D-02",
+    "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+   ],
+   [
+    4,
+    "S-REVIEW",
+    "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+   ],
+   [
+    5,
+    "S-FINAL",
+    "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+   ],
+   [
+    6,
+    "M-01-R",
+    "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+   ],
+   [
+    7,
+    "E-01-R",
+    "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+   ],
+   [
+    8,
+    "E-02-R",
+    "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+   ],
+   [
+    9,
+    "M-02-R",
+    "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+   ],
+   [
+    10,
+    "M-03-R",
+    "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+   ],
+   [
+    11,
+    "E-03-R",
+    "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+   ],
+   [
+    12,
+    "E-02-V",
+    "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+   ],
+   [
+    13,
+    "M-02-V",
+    "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+   ],
+   [
+    14,
+    "E-01-V",
+    "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+   ],
+   [
+    15,
+    "M-01-V",
+    "60f278d7248b19223c577a661413cb15d596d6f2a8a9188eac92e79bbc165468"
+   ]
+  ],
+  "anchor": [
+   47,
+   "3ca4e7c0041e058c35cfddd4703d3d57769a19cf7f0e1a7c5e10bf6369f8e4e2"
+  ],
+  "branches": {
+   "original": [
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNKNOWN",
+     "events": 47,
+     "log": "523b2372afb9314a45e86c02558f61141b8816bd59c9a0a54d7ab0e9f46beef6",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "MATCH",
+     "stop": "STOP_UNKNOWN",
+     "events": 47,
+     "log": "523b2372afb9314a45e86c02558f61141b8816bd59c9a0a54d7ab0e9f46beef6",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "deleted": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "changed": [
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "b5efd855e4f7ef018fc99ba229afca7c2f1c613dc588db3ad92a6cdde5dfc797",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "b5efd855e4f7ef018fc99ba229afca7c2f1c613dc588db3ad92a6cdde5dfc797",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "truncated": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "2cdc2e0b26f6e631ebb75f81a2d999a4aff8f75d13511b0f8f844f010f75edd8",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 46,
+     "log": "2cdc2e0b26f6e631ebb75f81a2d999a4aff8f75d13511b0f8f844f010f75edd8",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "rehashed": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "ec68d6e0295f86ce7aba10e5977ffdc38663940a9e7519ef72792de8361bfd1b",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "ec68d6e0295f86ce7aba10e5977ffdc38663940a9e7519ef72792de8361bfd1b",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ]
+  }
+ },
+ "ack_closed": {
+  "exit": 73,
+  "active": 15,
+  "last": "done",
+  "spent": 16,
+  "calls": [
+   [
+    0,
+    "S-DRAFT",
+    "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+   ],
+   [
+    1,
+    "D-01",
+    "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+   ],
+   [
+    2,
+    "D-03",
+    "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+   ],
+   [
+    3,
+    "D-02",
+    "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+   ],
+   [
+    4,
+    "S-REVIEW",
+    "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+   ],
+   [
+    5,
+    "S-FINAL",
+    "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+   ],
+   [
+    6,
+    "M-01-R",
+    "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+   ],
+   [
+    7,
+    "E-01-R",
+    "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+   ],
+   [
+    8,
+    "E-02-R",
+    "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+   ],
+   [
+    9,
+    "M-02-R",
+    "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+   ],
+   [
+    10,
+    "M-03-R",
+    "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+   ],
+   [
+    11,
+    "E-03-R",
+    "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+   ],
+   [
+    12,
+    "E-02-V",
+    "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+   ],
+   [
+    13,
+    "M-02-V",
+    "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+   ],
+   [
+    14,
+    "E-01-V",
+    "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+   ],
+   [
+    15,
+    "M-01-V",
+    "60f278d7248b19223c577a661413cb15d596d6f2a8a9188eac92e79bbc165468"
+   ]
+  ],
+  "anchor": [
+   48,
+   "6bc91749965cd04b455a9f43e5e7acf6ccbf2f8bf51d03696237d72a8903fc54"
+  ],
+  "branches": {
+   "original": [
+    {
+     "audit": "MATCH",
+     "stop": "STOP_DONE",
+     "events": 48,
+     "log": "528dfcd221797c95a42cbb12846698d8cf5d7325bc220ea428f885ef5b674b05",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "MATCH",
+     "stop": "STOP_DONE",
+     "events": 48,
+     "log": "528dfcd221797c95a42cbb12846698d8cf5d7325bc220ea428f885ef5b674b05",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "deleted": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 0,
+     "log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "changed": [
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 48,
+     "log": "00a05655ed1cf1f263d33edd7b7dfaa69ebfa6e811e82fde920c5772dd1bd7a8",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "LINK",
+     "stop": "HOLD/HISTORY",
+     "events": 48,
+     "log": "00a05655ed1cf1f263d33edd7b7dfaa69ebfa6e811e82fde920c5772dd1bd7a8",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "truncated": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "23414895b54e154c7f4522bc48b652b298ee434f26f8b89dd4a41555e2a92e8d",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 47,
+     "log": "23414895b54e154c7f4522bc48b652b298ee434f26f8b89dd4a41555e2a92e8d",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ],
+   "rehashed": [
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 48,
+     "log": "7b3ed832b5bb26cc99417fc2bcf5b0f349189bbb5311df91d6eb6e7aaed57bc0",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    },
+    {
+     "audit": "ANCHOR",
+     "stop": "HOLD/HISTORY",
+     "events": 48,
+     "log": "7b3ed832b5bb26cc99417fc2bcf5b0f349189bbb5311df91d6eb6e7aaed57bc0",
+     "sink": "a95849a666b7f8e8b2538f53a874e0d45aaf086aa1267e0b6e18e9420cd5f148",
+     "calls": 16
+    }
+   ]
+  }
+ }
+}

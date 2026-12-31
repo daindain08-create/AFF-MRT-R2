@@ -1,0 +1,29 @@
+R2 PDF, companion files and 9 data files verified.
+D10 {('accept', 'accept'): 11, ('reject', 'accept'): 15, ('reject', 'reject'): 22, ('reject', 'exception'): 22}
+D11 words 9330 no stop 18 stop on first operation 6220
+M1 O0 O1 O2 O3 roots 44 280 280 280 40
+M2 O0 O1 O2 O3 roots 14 1120 1120 1120 16
+M3 O0 O1 O2 O3 roots 0 0 1380 1380 12
+M3 roots ['RS', 'RU', 'rs', 'ru', 'RrS', 'RrU', 'Rrs', 'Rru', 'rRS', 'rRU', 'rRs', 'rRu']
+M4 O0 O1 O2 O3 roots 44 82 82 140 20
+M5 O0 O1 O2 O3 roots 0 0 0 0 0
+M6 O0 O1 O2 O3 roots 26 98 98 732 12
+M7 O0 O1 O2 O3 roots 0 3068 3068 6386 1142
+new 20 20 {'OK': 9, 'HOLD/TIME': 4, 'HOLD/GATE': 5, 'HOLD/FORMAT': 2}
+d10 70 65 {'OK': 11, 'HOLD/GATE': 32, 'HOLD/AUTH': 9, 'HOLD/TIME': 4, 'HOLD/FORMAT': 14}
+fault 8 8 {'HOLD/AUTH': 1, 'HOLD/TIME': 1, 'HOLD/DUP': 1, 'HOLD/UNKNOWN': 1, 'HOLD/RUN': 1, 'HOLD/FORMAT': 1, 'HOLD/ANCHOR': 1, 'NEW_ID_ONLY': 1}
+word 120 120 {'OK': 2, 'HOLD/GATE': 88, 'HOLD/DUP': 17, 'HOLD/UNKNOWN': 13}
+D17 total, sum within families, distinct 218 213 210
+D17 repeated digests [['limit.00', 'index.00', 'allowed.00', 'authority.00', 'now.00', 'deadline.00', 'RS'], ['F03', 'RRR'], ['F04', 'RUR']]
+D18 clean calls 20 fault cases 9
+D18 first rejection at schedule or event comparison ['content', 'misdirect', 'wrongIndex']
+cold idle 15 15 STOP_UNUSED
+reserved held 15 15 STOP_UNUSED
+intent_open held 15 15 STOP_UNUSED
+intent_closed intent 16 15 STOP_UNKNOWN
+sent intent 16 16 STOP_UNKNOWN
+ack_open intent 16 16 STOP_UNKNOWN
+ack_closed done 16 16 STOP_DONE
+D18 boots {('MATCH', 'STOP_UNUSED'): 6, ('ANCHOR', 'HOLD/HISTORY'): 42, ('LINK', 'HOLD/HISTORY'): 14, ('MATCH', 'STOP_UNKNOWN'): 6, ('MATCH', 'STOP_DONE'): 2}
+X04 [('STOP_UNKNOWN', 'MATCH', 'STOP_UNKNOWN'), ('STOP_UNKNOWN', 'ANCHOR', 'HOLD/HISTORY')]
+X04 fixed stop, changed audit. All extract checks passed.

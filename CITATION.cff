@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo record when using these replication materials."
+title: "AFF_MRT v1.0 — Foundational integration of a human-governed multi-agent research workflow"
+authors:
+  - family-names: dinastand
+    orcid: "https://orcid.org/0009-0008-5871-5451"
+version: "R2"
+doi: "10.5281/zenodo.25173741"
+repository-code: "https://github.com/daindain08-create/AFF-MRT-R2"
+url: "https://ihatov-research-lab.skillfulpecan32.chatgpt.site/publications/aff-mrt-v1/"
+preferred-citation:
+  type: report
+  title: "AFF_MRT v1.0 — Foundational integration of a human-governed multi-agent research workflow"
+  authors:
+    - family-names: dinastand
+      orcid: "https://orcid.org/0009-0008-5871-5451"
+  year: 2026
+  publisher:
+    name: Zenodo
+  version: "R2"
+  doi: "10.5281/zenodo.25173741"
+  notes: Technical report

@@ -1,0 +1,783 @@
+{
+ "order": [
+  "S-DRAFT",
+  "D-01",
+  "D-03",
+  "D-02",
+  "S-REVIEW",
+  "S-FINAL",
+  "M-01-R",
+  "E-01-R",
+  "E-02-R",
+  "M-02-R",
+  "M-03-R",
+  "E-03-R",
+  "E-02-V",
+  "M-02-V",
+  "E-01-V",
+  "M-01-V",
+  "M-03-V",
+  "E-03-V",
+  "E-I",
+  "M-I"
+ ],
+ "checks": [
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ],
+  [
+   "EXACT",
+   "ALLOW",
+   "OK",
+   "OK"
+  ]
+ ],
+ "frames": {
+  "S-DRAFT": {
+   "slot": "S-DRAFT",
+   "inputs": [],
+   "received": [],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "D-01": {
+   "slot": "D-01",
+   "inputs": [],
+   "received": [],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a"
+  },
+  "D-03": {
+   "slot": "D-03",
+   "inputs": [],
+   "received": [],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "D-02": {
+   "slot": "D-02",
+   "inputs": [],
+   "received": [],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "S-REVIEW": {
+   "slot": "S-REVIEW",
+   "inputs": [
+    "S-DRAFT"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae7a2bae8aa8de6b8880a494e56454e544f52592d454e440a"
+  },
+  "S-FINAL": {
+   "slot": "S-FINAL",
+   "inputs": [
+    "S-DRAFT",
+    "S-REVIEW"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae7a2bae8aa8de6b8880a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "M-01-R": {
+   "slot": "M-01-R",
+   "inputs": [
+    "D-02",
+    "D-03"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540a4d2d30312d523e303220e68c87e69198e381aae381970a4d2d30312d523e303320e68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+  },
+  "E-01-R": {
+   "slot": "E-01-R",
+   "inputs": [
+    "D-01"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+  },
+  "E-02-R": {
+   "slot": "E-02-R",
+   "inputs": [
+    "D-02"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+  },
+  "M-02-R": {
+   "slot": "M-02-R",
+   "inputs": [
+    "D-01",
+    "D-03"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540a4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a4d2d30322d523e303320e68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+  },
+  "M-03-R": {
+   "slot": "M-03-R",
+   "inputs": [
+    "D-01",
+    "D-02"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540a4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a4d2d30332d523e303220e68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+  },
+  "E-03-R": {
+   "slot": "E-03-R",
+   "inputs": [
+    "D-03"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+  },
+  "E-02-V": {
+   "slot": "E-02-V",
+   "inputs": [
+    "D-02",
+    "E-02-R"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "M-02-V": {
+   "slot": "M-02-V",
+   "inputs": [
+    "D-02",
+    "M-01-R>02",
+    "M-03-R>02"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "4d2d30312d523e303220e68c87e69198e381aae381970a",
+    "4d2d30332d523e303220e68c87e69198e381aae381970a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "E-01-V": {
+   "slot": "E-01-V",
+   "inputs": [
+    "D-01",
+    "E-01-R"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a"
+  },
+  "M-01-V": {
+   "slot": "M-01-V",
+   "inputs": [
+    "D-01",
+    "M-02-R>01",
+    "M-03-R>01"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+    "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+    "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "M-03-V": {
+   "slot": "M-03-V",
+   "inputs": [
+    "D-03",
+    "M-01-R>03",
+    "M-02-R>03"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "4d2d30312d523e303320e68c87e69198e381aae381970a",
+    "4d2d30322d523e303320e68c87e69198e381aae381970a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "E-03-V": {
+   "slot": "E-03-V",
+   "inputs": [
+    "D-03",
+    "E-03-R"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae68c87e69198e381aae381970a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "E-I": {
+   "slot": "E-I",
+   "inputs": [
+    "E-01-V",
+    "E-02-V",
+    "E-03-V"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  },
+  "M-I": {
+   "slot": "M-I",
+   "inputs": [
+    "M-01-V",
+    "M-02-V",
+    "M-03-V"
+   ],
+   "received": [
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+    "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   ],
+   "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+  }
+ },
+ "ranges": {
+  "M-01-R>02": [
+   16,
+   39
+  ],
+  "M-01-R>03": [
+   39,
+   62
+  ],
+  "M-02-R>01": [
+   16,
+   57
+  ],
+  "M-02-R>03": [
+   57,
+   80
+  ],
+  "M-03-R>01": [
+   16,
+   58
+  ],
+  "M-03-R>02": [
+   58,
+   81
+  ]
+ },
+ "calls": [
+  [
+   0,
+   "S-DRAFT",
+   "87d4aadb9220f24bfaf1a07acc089561e3c046367fa087eddb3271918652f688"
+  ],
+  [
+   1,
+   "D-01",
+   "28f356429a5e2d914e17f6cea3842d6e0939875d900899cbfece68ab889fa6c9"
+  ],
+  [
+   2,
+   "D-03",
+   "baf6b2166c87d47c1b94f2540c576e6f10b78bec93544b62325ad5e771534e5e"
+  ],
+  [
+   3,
+   "D-02",
+   "2a854ca1f824875ce50fdc35833477ea17589bdf8474cfde39884fc8cb5d2458"
+  ],
+  [
+   4,
+   "S-REVIEW",
+   "d13cb5b98fc666f58a780f3f1893b8872987231a81ae67906667a56bd3c3d5ed"
+  ],
+  [
+   5,
+   "S-FINAL",
+   "69caa55c58793276828ed96204e96f51f6b774499f32631311c0779cb0d73bb9"
+  ],
+  [
+   6,
+   "M-01-R",
+   "da2c82a3a0021e659d3fa5051f9a35778a3845ca4fea435eed2dc669b359b253"
+  ],
+  [
+   7,
+   "E-01-R",
+   "c1775addc5cdb81f686649b94f4cdddfb851caa508ecffc6f15f8885fc6714e3"
+  ],
+  [
+   8,
+   "E-02-R",
+   "e263a036aa8105bee65210d90836ebb830580aff237e1605b21074d9e665c538"
+  ],
+  [
+   9,
+   "M-02-R",
+   "3359722a9b6f5ff2117572cd5ea9dcbc5c8437f54268342306351dab2efb9ddb"
+  ],
+  [
+   10,
+   "M-03-R",
+   "c5f78cbb9530a27b8e8526e67c97cda7d3150f92e6150af25f32f3fc6f4ebd18"
+  ],
+  [
+   11,
+   "E-03-R",
+   "59ee499a1ddcfac6892bcd7509edd34bbbd93e9b10650c61f4fcaf904a9c0733"
+  ],
+  [
+   12,
+   "E-02-V",
+   "f6b1a6c8eea73acfd7b3fb94d916f1010c01ec4d84e653b55bbab414bf8b326a"
+  ],
+  [
+   13,
+   "M-02-V",
+   "78659fcbdeb57364ec23ca792c159563acd0e23ab201cf6c849d77d4c3010fed"
+  ],
+  [
+   14,
+   "E-01-V",
+   "cdecc113da9d843042170af2cf5eb52370b9e754213c2b6341a6b86300e63e1f"
+  ],
+  [
+   15,
+   "M-01-V",
+   "60f278d7248b19223c577a661413cb15d596d6f2a8a9188eac92e79bbc165468"
+  ],
+  [
+   16,
+   "M-03-V",
+   "7738e4db3bdb8c684fc1c6a97f25358dc3b6ed0c74fc56086537b69897d2aa64"
+  ],
+  [
+   17,
+   "E-03-V",
+   "0ee07ca8989e21aa11225dd8bb2902e6c34ff3cab3517c45545acb2302754426"
+  ],
+  [
+   18,
+   "E-I",
+   "883cb421c44f1ce09000811c1454c0f8e23a801d232c4a87fc0110f8ecba8c3b"
+  ],
+  [
+   19,
+   "M-I",
+   "3496335fd4857b61494552f4874c71d8a3759acc3be3911636a866b7f77689f3"
+  ]
+ ],
+ "finals": {
+  "M-I": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+  "S-FINAL": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a",
+  "E-I": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+ },
+ "decisions": [
+  [
+   "L1",
+   "M-02-R>01",
+   "ADD",
+   "B",
+   2
+  ],
+  [
+   "L2",
+   "D-01",
+   "KEEP",
+   "A",
+   1
+  ],
+  [
+   "L3",
+   "M-03-R>01",
+   "REJECT",
+   "A",
+   1
+  ]
+ ],
+ "anchor": [
+  60,
+  "3270f03f2fc3be92fc5a13e710c7a75fcd45469cee072bf81363cbb802b625d0"
+ ],
+ "reason": "COMPLETE",
+ "bad": {
+  "transport": {
+   "checks": [
+    "HOLD/RAW",
+    "ALLOW",
+    "OK",
+    "HOLD/RAW"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/RAW",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e44"
+   }
+  },
+  "scope": {
+   "checks": [
+    "EXACT",
+    "HOLD/SCOPE",
+    "OK",
+    "HOLD/SCOPE"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/SCOPE",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01",
+     "D-02"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a",
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  },
+  "unsealed": {
+   "checks": [
+    "EXACT",
+    "HOLD/GATE",
+    "OK",
+    "HOLD/GATE"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/GATE",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  },
+  "time": {
+   "checks": [
+    "EXACT",
+    "ALLOW",
+    "HOLD/TIME",
+    "HOLD/TIME"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/TIME",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  },
+  "auth": {
+   "checks": [
+    "EXACT",
+    "ALLOW",
+    "HOLD/AUTH",
+    "HOLD/AUTH"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/AUTH",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  },
+  "misdirect": {
+   "checks": [
+    "EXACT",
+    "ALLOW",
+    "OK",
+    "HOLD/TARGET"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/TARGET",
+   "target": "E-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  },
+  "content": {
+   "checks": [
+    "EXACT",
+    "ALLOW",
+    "OK",
+    "HOLD/CONTENT"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/CONTENT",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e303320e68c87e69198e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  },
+  "wrongAnchor": {
+   "checks": [
+    "EXACT",
+    "ALLOW",
+    "HOLD/ANCHOR",
+    "HOLD/ANCHOR"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/ANCHOR",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  },
+  "wrongIndex": {
+   "checks": [
+    "EXACT",
+    "ALLOW",
+    "OK",
+    "HOLD/INDEX"
+   ],
+   "step": 16,
+   "calls": 15,
+   "spent": 15,
+   "records": 45,
+   "reason": "HOLD/INDEX",
+   "target": "M-01-V",
+   "event": {
+    "slot": "M-01-V",
+    "inputs": [
+     "D-01",
+     "M-02-R>01",
+     "M-03-R>01"
+    ],
+    "received": [
+     "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0a494e56454e544f52592d454e440a",
+     "4d2d30322d523e3031204c3120e781b0e889b2e381aee58fb0e381aee8a898e8bc89e381aae381970a",
+     "4d2d30332d523e3031204c3320e69cb1e889b2e381aee69cade381af33e69e9ae381abe4bfaee6ada30a"
+    ],
+    "stored": "494e56454e544f52592d53544152540ae69cb1e889b2e381aee69cade381af32e69e9a0ae781b0e889b2e381aee58fb0e381af31e58fb00a494e56454e544f52592d454e440a"
+   }
+  }
+ }
+}

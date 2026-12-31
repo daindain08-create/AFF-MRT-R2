@@ -1,0 +1,106 @@
+name: Finite checks
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    if: github.event.created && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    outputs:
+      revision: ${{ steps.publish.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v6
+      - id: publish
+        name: Import pinned public archive and tag the source snapshot
+        run: |
+          set -euo pipefail
+          test ! -e replication
+          echo 'd505df1d53fdcd60d0107e554aeb59a75658db9d2f12cb96a2cf9a755dbd161e  AFF_MRT_R2_Reader.zip' > ARCHIVE.sha256
+          for url in 'https://ihatov-research-lab.skillfulpecan32.chatgpt.site/downloads/AFF_MRT_R2_Reader.zip' 'https://zenodo.org/records/25173741/files/AFF_MRT_R2_Reader.zip?download=1'; do
+            if curl -fsSL --retry 2 --max-time 60 "$url" -o AFF_MRT_R2_Reader.zip && sha256sum -c ARCHIVE.sha256; then break; fi
+          done
+          sha256sum -c ARCHIVE.sha256
+          unzip -q AFF_MRT_R2_Reader.zip -d replication
+          cat > README.md <<'DOC'
+          # AFF_MRT v1.0 — Foundational integration of a human-governed multi-agent research workflow
+          
+          [![Finite checks](https://github.com/daindain08-create/AFF-MRT-R2/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/daindain08-create/AFF-MRT-R2/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25173741.svg)](https://doi.org/10.5281/zenodo.25173741)
+          
+          [dinastand](https://orcid.org/0009-0008-5871-5451) · IHATOV RESEARCH LAB · [Research page / 論文・日本語資料](https://ihatov-research-lab.skillfulpecan32.chatgpt.site/publications/aff-mrt-v1/)
+          
+          Check nine extracts from the archived records. 公開抜粋9件の整合性を確認します。元の運用は再実行しません。
+          
+          ## Reproduce / 再現手順
+          
+          Linux · Bash · Python 3.12. Run from the repository root.
+          
+              cd replication
+              python3 -B check.py
+          
+          [Scope and original instructions](replication/) · [Archive](AFF_MRT_R2_Reader.zip) · [SHA-256](ARCHIVE.sha256)
+          
+          The checks reproduce finite computations. General claims depend on the arguments in the paper. 有限範囲の検算です。一般の場合の証明は論文を参照してください。
+          
+          ## Citation and reuse / 引用と利用条件
+          
+          dinastand (2026). *AFF_MRT v1.0 — Foundational integration of a human-governed multi-agent research workflow*. R2, Zenodo. https://doi.org/10.5281/zenodo.25173741
+          
+          See the [Zenodo record](https://doi.org/10.5281/zenodo.25173741) and original notices for terms. 原資料の利用条件を参照してください。
+          DOC
+          cat > CITATION.cff <<'CFF'
+          cff-version: 1.2.0
+          message: "Please cite the Zenodo record when using these replication materials."
+          title: "AFF_MRT v1.0 — Foundational integration of a human-governed multi-agent research workflow"
+          authors:
+            - family-names: dinastand
+              orcid: "https://orcid.org/0009-0008-5871-5451"
+          version: "R2"
+          doi: "10.5281/zenodo.25173741"
+          repository-code: "https://github.com/daindain08-create/AFF-MRT-R2"
+          url: "https://ihatov-research-lab.skillfulpecan32.chatgpt.site/publications/aff-mrt-v1/"
+          preferred-citation:
+            type: report
+            title: "AFF_MRT v1.0 — Foundational integration of a human-governed multi-agent research workflow"
+            authors:
+              - family-names: dinastand
+                orcid: "https://orcid.org/0009-0008-5871-5451"
+            year: 2026
+            publisher:
+              name: Zenodo
+            version: "R2"
+            doi: "10.5281/zenodo.25173741"
+            notes: Technical report
+          CFF
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f replication README.md CITATION.cff ARCHIVE.sha256 AFF_MRT_R2_Reader.zip
+          git commit -m 'Import R2 verification files from 10.5281/zenodo.25173741'
+          git tag R2
+          git push --atomic origin HEAD:main refs/tags/R2
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  replay:
+    needs: import
+    if: always() && (needs.import.result == 'success' || needs.import.result == 'skipped')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ needs.import.outputs.revision || github.sha }}
+          persist-credentials: false
+      - name: Match archive and expanded source files
+        run: |
+          echo 'd505df1d53fdcd60d0107e554aeb59a75658db9d2f12cb96a2cf9a755dbd161e  AFF_MRT_R2_Reader.zip' | sha256sum -c -
+          unzip -q AFF_MRT_R2_Reader.zip -d original
+          diff -qr original replication
+      - name: Replay finite computations
+        working-directory: replication
+        env:
+          OMP_NUM_THREADS: '2'
+        run: |
+          python3 -B check.py
